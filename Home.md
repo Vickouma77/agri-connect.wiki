@@ -7,14 +7,14 @@ Smallholder farmers in Africa often face difficulties accessing markets to sell 
 AgriConnect is a microservice-based platform that provides real-time market information, connects farmers directly with buyers, and offers logistical support to streamline the supply chain. This platform can be accessed via a mobile app built using Kotlin Multi-Platform (KMP), making it available on both Android and iOS devices.
 
 ## Features
-[*] Real-Time Market Prices
-[*] Direct Buyer-Seller Connection
-[*] Logistical Support
-[*] Technical and Expert support
-[*] Weather and Crop Advisory
-[*] Payment Integration
+[^1]: Real-Time Market Prices
+[^2]: Direct Buyer-Seller Connection
+[^3]: Logistical Support
+[^4]: Technical and Expert support
+[^5]: Weather and Crop Advisory
+[^6]: Payment Integration
 
 ## Potential Impact:
-~ Empower smallholder farmers by providing them with critical market information and direct access to buyers.
-~ Increase transparency in the agricultural supply chain, reducing exploitation by middlemen.
-~ Improve the overall efficiency of the agricultural market, benefiting both farmers and buyers.
+-[] Empower smallholder farmers by providing them with critical market information and direct access to buyers.
+-[] Increase transparency in the agricultural supply chain, reducing exploitation by middlemen.
+-[] Improve the overall efficiency of the agricultural market, benefiting both farmers and buyers.
