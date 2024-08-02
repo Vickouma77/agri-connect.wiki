@@ -18,3 +18,10 @@ AgriConnect is a microservice-based platform that provides real-time market info
 * Empower smallholder farmers by providing them with critical market information and direct access to buyers.
 * Increase transparency in the agricultural supply chain, reducing exploitation by middlemen.
 * Improve the overall efficiency of the agricultural market, benefiting both farmers and buyers.
+
+# Implementation Plan:
+* Requirements Gathering
+* System Design
+* Continuous Development
+* Integration and Testing
+
